@@ -1,0 +1,17 @@
+<div class="barra-navegacion">
+  <h2>{{ titulo }}</h2>
+  <ul class="lista-opciones">
+    <li *ngFor="let opcion of opciones" 
+        [class.activa]="opcion.esFuncional && esActiva(opcion.ruta!)"
+        [class.funcional]="opcion.esFuncional"
+        [class.no-funcional]="!opcion.esFuncional">
+      <a *ngIf="opcion.esFuncional" 
+         [routerLink]="opcion.ruta" 
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{exact: false}">
+        {{ opcion.texto }}
+      </a>
+      <span *ngIf="!opcion.esFuncional">{{ opcion.texto }}</span>
+    </li>
+  </ul>
+</div>

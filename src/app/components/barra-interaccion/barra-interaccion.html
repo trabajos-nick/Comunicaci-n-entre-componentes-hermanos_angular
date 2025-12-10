@@ -1,0 +1,9 @@
+<div class="barra-interaccion">
+  <div class="logo">
+    <img src="https://www.pngall.com/wp-content/uploads/17/Blue-Lock-Unique-Insignia-PNG.png" alt="Blue Lock Logo">
+  </div>
+
+  <button [class.active]="selected === 'opcion1'" (click)="selectOption('opcion1')">Botón 1</button>
+  <button [class.active]="selected === 'opcion2'" (click)="selectOption('opcion2')">Botón 2</button>
+  <button [class.active]="selected === 'opcion3'" (click)="selectOption('opcion3')">Botón 3</button>
+</div>
